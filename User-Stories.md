@@ -44,15 +44,7 @@
 
 ---
 
-### **6. Newsletter abonnieren**
-- **Als regelmäßiger Besucher** möchte ich über Neuigkeiten informiert werden.  
-  **Akzeptanzkriterien:**
-  - Newsletter-Anmeldung mit Double-Opt-In.
-  - Inhalte wie neue Tiere, Events und Sonderangebote.
-
----
-
-### **7. Inhalte verwalten (Admin)**
+### **6. Inhalte verwalten (Admin)**
 - **Als Admin** möchte ich die Website-Inhalte einfach aktualisieren können.  
   **Akzeptanzkriterien:**
   - Admin-Panel zum Bearbeiten von Texten und Bildern.
@@ -60,23 +52,7 @@
 
 ---
 
-### **8. Mobilfreundlichkeit**
-- **Als Besucher** möchte ich die Website auf meinem Smartphone nutzen können.  
-  **Akzeptanzkriterien:**
-  - Responsives Design.
-  - Mobilfreundliche Navigation und Buttons.
-
----
-
-### **9. Mehrsprachigkeit**
-- **Als Besucher** möchte ich die Inhalte in meiner bevorzugten Sprache sehen.  
-  **Akzeptanzkriterien:**
-  - Sprachauswahl (mindestens Deutsch und Englisch).
-  - Automatische Vorschläge basierend auf Browser-Einstellungen.
-
----
-
-### **10. Nachhaltigkeit**
+### **7. Nachhaltigkeit**
 - **Als Besucher** möchte ich mehr über die Umwelt- und Artenschutzprojekte des Zoos erfahren.  
   **Akzeptanzkriterien:**
   - Detaillierte Projektbeschreibungen mit Bildern und Videos.
