@@ -11,3 +11,5 @@ Wir haben die folgenden Mockup-Seiten erstellt:
 ![grafik](https://github.com/user-attachments/assets/f018cece-09cb-4fc7-b944-bffe09536e82)
 # Events
 ![grafik](https://github.com/user-attachments/assets/c4157fa4-4971-4d24-be9e-e97371b4f5c8)
+
+[Zurück zu Hauptseite](Home)
