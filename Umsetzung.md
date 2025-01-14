@@ -88,3 +88,5 @@
   - Eine Seite über Umwelt- und Artenschutzprojekte wurde erstellt.  
   - Besucher können mehr über die laufenden Projekte erfahren, unterstützt durch Bilder und Videos.  
   - Eine Funktion zum Spenden für diese Projekte wurde integriert.  
+
+[Zurück zu Hauptseite](Home)
