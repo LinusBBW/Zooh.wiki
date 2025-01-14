@@ -2,4 +2,4 @@
 
 * [Mockup's](wiki/Mockup's)
 * [Umsetzung](wiki/Umsetzung)
-* [User Stories](wiki/User Stories)
+* [User Stories](wiki/User-Stories)
