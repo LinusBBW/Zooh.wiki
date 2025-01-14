@@ -49,15 +49,7 @@
 
 ---
 
-## **6. Newsletter**
-- **Umsetzung:**  
-  - Ein Newsletter-Anmeldeformular wurde hinzugefügt.  
-  - Double-Opt-In wird verwendet, um die Anmeldung zu bestätigen.  
-  - Newsletter enthalten Updates zu neuen Tieren, Veranstaltungen und Sonderangeboten.  
-
----
-
-## **7. Admin-Panel**
+## **6. Admin-Panel**
 - **Umsetzung:**  
   - Ein Admin-Panel wurde entwickelt, das es ermöglicht:  
     - Tierbeschreibungen zu bearbeiten.  
@@ -67,23 +59,7 @@
 
 ---
 
-## **8. Mobilfreundlichkeit**
-- **Umsetzung:**  
-  - Die gesamte Website wurde responsiv gestaltet.  
-  - Navigation und Buttons sind für mobile Geräte optimiert.  
-  - Inhalte passen sich automatisch an die Bildschirmgröße an.  
-
----
-
-## **9. Mehrsprachigkeit**
-- **Umsetzung:**  
-  - Eine Sprachumschaltung wurde hinzugefügt.  
-  - Inhalte der Website sind in Deutsch und Englisch verfügbar.  
-  - Automatische Erkennung der Browsersprache mit Vorschlag zur Sprachauswahl.  
-
----
-
-## **10. Artenschutz**
+## **7. Artenschutz**
 - **Umsetzung:**  
   - Eine Seite über Umwelt- und Artenschutzprojekte wurde erstellt.  
   - Besucher können mehr über die laufenden Projekte erfahren, unterstützt durch Bilder und Videos.  
