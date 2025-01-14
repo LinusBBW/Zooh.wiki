@@ -1,13 +1,13 @@
 # User Stories für die Zooh Website
 
 ## Allgemeine Benutzer
-### 1. Als Benutzer möchte ich schnell und einfach auf die Startseite navigieren können, damit ich einen Überblick über die angebotenen Funktionen der Website bekomme.
+> 1. Als Benutzer möchte ich schnell und einfach auf die Startseite navigieren können, damit ich einen Überblick über die angebotenen Funktionen der Website bekomme.
 
-**    Akzeptanzkriterien:**
-        Die Startseite zeigt einen klaren Überblick über alle Hauptfeatures.
-        Es gibt eine gut sichtbare Navigation.
+> Akzeptanzkriterien:
+>         Die Startseite zeigt einen klaren Überblick über alle Hauptfeatures.
+>         Es gibt eine gut sichtbare Navigation.
 
-### 2. Als Benutzer möchte ich ein modernes und ansprechendes Design sehen, damit ich die Website gerne benutze.
+2. Als Benutzer möchte ich ein modernes und ansprechendes Design sehen, damit ich die Website gerne benutze.
 
 **    Akzeptanzkriterien:**
         Einheitliche Farbpalette und modernes Layout.
