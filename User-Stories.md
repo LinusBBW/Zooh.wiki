@@ -1,91 +1,50 @@
-# User Stories für die Zooh Website
+User Stories für die Zooh Website
+1. Registrierung und Anmeldung
 
-## Allgemeine Benutzer
-> 1. Als Benutzer möchte ich schnell und einfach auf die Startseite navigieren können, damit ich einen Überblick über die angebotenen Funktionen der Website bekomme.
+    Als neuer Nutzer möchte ich mich auf der Zooh-Website registrieren können, um Zugriff auf alle Funktionen der Plattform zu erhalten.
+    Als registrierter Nutzer möchte ich mich mit meinem Benutzernamen und Passwort anmelden können, um auf meine personalisierten Inhalte zugreifen zu können.
 
-> Akzeptanzkriterien:
->         Die Startseite zeigt einen klaren Überblick über alle Hauptfeatures.
->         Es gibt eine gut sichtbare Navigation.
+2. Dashboard
 
-2. Als Benutzer möchte ich ein modernes und ansprechendes Design sehen, damit ich die Website gerne benutze.
+    Als eingeloggter Nutzer möchte ich ein persönliches Dashboard sehen, um schnell auf meine wichtigsten Funktionen und Informationen zugreifen zu können.
+    Als Administrator möchte ich ein Admin-Dashboard sehen, um die Benutzerverwaltung und Systemlogs effizient zu steuern.
 
-**    Akzeptanzkriterien:**
-        Einheitliche Farbpalette und modernes Layout.
-        Responsives Design für Mobilgeräte und Desktop.
+3. Eventverwaltung
 
-3. Als Benutzer möchte ich eine Suchfunktion haben, damit ich Inhalte schneller finden kann.
+    Als Nutzer möchte ich Events erstellen, bearbeiten und löschen können, um meine Termine und Aktivitäten zu organisieren.
+    Als Administrator möchte ich die Events aller Nutzer einsehen und verwalten können, um die Plattform zu moderieren.
 
-    Akzeptanzkriterien:
-        Eine Suchleiste ist auf jeder Seite verfügbar.
-        Ergebnisse werden nach Relevanz angezeigt.
+4. Kalenderfunktion
 
-Admin-Benutzer
-4. Als Admin möchte ich mich einloggen können, damit ich Zugriff auf erweiterte Verwaltungsfunktionen habe.
+    Als Nutzer möchte ich einen Kalender sehen, der meine geplanten Events anzeigt, um meine Termine übersichtlich darzustellen.
+    Als Nutzer möchte ich Events in meinem Kalender filtern können (z. B. nach Kategorie), um nur relevante Termine anzuzeigen.
 
-    Akzeptanzkriterien:
-        Admin-Bereich ist nur für eingeloggte Benutzer verfügbar.
-        Fehlgeschlagene Login-Versuche werden protokolliert.
+5. Materialverwaltung
 
-5. Als Admin möchte ich Benutzer verwalten können, damit ich neue Konten erstellen, bearbeiten oder löschen kann.
+    Als Nutzer möchte ich Materialien zu meinen Events hinzufügen, bearbeiten und entfernen können, um eine präzise Eventplanung zu ermöglichen.
+    Als Administrator möchte ich Materialien global verwalten können, um die Verfügbarkeit und Korrektheit der Materialdaten sicherzustellen.
 
-    Akzeptanzkriterien:
-        Benutzerliste mit Such- und Filterfunktion.
-        Bestätigungsmeldungen vor Löschaktionen.
+6. Benachrichtigungssystem
 
-6. Als Admin möchte ich Systemlogs einsehen können, damit ich Aktionen und Änderungen nachvollziehen kann.
+    Als Nutzer möchte ich Benachrichtigungen erhalten, wenn ein Event erstellt, geändert oder gelöscht wurde, um immer auf dem neuesten Stand zu sein.
+    Als Nutzer möchte ich Fehler- und Erfolgsmeldungen bei Aktionen (z. B. Event-Erstellung) sehen, um die Ergebnisse meiner Aktionen nachvollziehen zu können.
 
-    Akzeptanzkriterien:
-        Logs zeigen Änderungen und den verantwortlichen Benutzer an.
-        Logs können nach Datum und Aktion gefiltert werden.
+7. Responsives Design
 
-Materialverwaltung
-7. Als Benutzer möchte ich verfügbare Materialien durchsuchen können, damit ich passende Artikel finden kann.
+    Als Nutzer möchte ich die Website sowohl auf meinem Desktop als auch auf meinem Smartphone nutzen können, um flexibel auf die Inhalte zugreifen zu können.
+    Als Nutzer möchte ich eine benutzerfreundliche Navigation auf mobilen Geräten haben, um die Website intuitiv bedienen zu können.
 
-    Akzeptanzkriterien:
-        Materialien sind nach Kategorien filterbar.
-        Suchfunktion zeigt relevante Materialien.
+8. Rechte- und Rollenmanagement
 
-8. Als Benutzer möchte ich Materialien reservieren können, damit ich sie für eine bestimmte Zeit verwenden kann.
+    Als Administrator möchte ich Rollen für Nutzer vergeben und verwalten können, um den Zugriff auf bestimmte Funktionen zu steuern.
+    Als Nutzer möchte ich nur auf Funktionen zugreifen können, die meiner Rolle entsprechen, um ein sicheres und personalisiertes Erlebnis zu haben.
 
-    Akzeptanzkriterien:
-        Reservierungen zeigen verfügbare Zeitfenster.
-        Benutzer werden über den Status ihrer Reservierung informiert.
+9. Suche und Filter
 
-9. Als Benutzer möchte ich sehen können, welche Materialien nicht verfügbar sind, damit ich meine Planung anpassen kann.
+    Als Nutzer möchte ich eine Suchfunktion haben, um Events und Materialien schnell finden zu können.
+    Als Nutzer möchte ich Filteroptionen nutzen können, um meine Suchergebnisse einzuschränken.
 
-    Akzeptanzkriterien:
-        Nicht verfügbare Materialien werden klar markiert.
-        Es gibt Hinweise auf Verfügbarkeiten in der Zukunft.
+10. Datenschutz und Sicherheit
 
-Events
-10. Als Benutzer möchte ich geplante Events im Kalender sehen, damit ich meine Teilnahme planen kann.
-
-    Akzeptanzkriterien:
-        Events sind mit Details wie Datum, Zeit und Beschreibung versehen.
-        Kalender zeigt Event-Indikatoren (z. B. Punkte oder Linien).
-
-11. Als Admin möchte ich Events erstellen, bearbeiten und löschen können, damit ich den Kalender aktuell halten kann.
-
-    Akzeptanzkriterien:
-        Formular zur Erstellung und Bearbeitung von Events.
-        Bestätigung vor dem Löschen von Events.
-
-Feedback
-12. Als Benutzer möchte ich Feedback zur Website geben können, damit ich zur Verbesserung beitragen kann.
-
-    Akzeptanzkriterien:
-        Feedbackformular mit Feldern für Name, E-Mail und Nachricht.
-        Erfolgsmeldung nach dem Absenden.
-
-13. Als Admin möchte ich Feedback einsehen können, damit ich Verbesserungsvorschläge umsetzen kann.
-
-    Akzeptanzkriterien:
-        Feedback wird nach Datum sortiert angezeigt.
-        Möglichkeit, Feedback als "bearbeitet" zu markieren.
-
-Sicherheit
-14. Als Benutzer möchte ich sicherstellen, dass meine persönlichen Daten geschützt sind, damit ich der Website vertrauen kann.
-
-    Akzeptanzkriterien:
-        Verschlüsselte Datenübertragung (HTTPS).
-        Passwortrichtlinien für sichere Konten.
+    Als Nutzer möchte ich sicher sein, dass meine persönlichen Daten geschützt sind, um die Plattform vertrauensvoll nutzen zu können.
+    Als Administrator möchte ich Zugriff auf Sicherheitsprotokolle haben, um Probleme schnell zu identifizieren und zu beheben.
