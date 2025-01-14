@@ -1,41 +1,79 @@
-# User Stories für die Zooh-Website
+# User Stories für die Zooh Website
 
-## 1. Registrierung und Anmeldung
-- **Als neuer Nutzer** möchte ich mich auf der Zooh-Website registrieren können, **um Zugriff auf alle Funktionen der Plattform zu erhalten**.
-- **Als registrierter Nutzer** möchte ich mich mit meinem Benutzernamen und Passwort anmelden können, **um auf meine personalisierten Inhalte zugreifen zu können**.
+## 1. Als Besucher möchte ich schnell einen Überblick über die Zooh-Website bekommen, um zu verstehen, welche Inhalte und Funktionen verfügbar sind.
+- **Akzeptanzkriterien:**
+  - Eine übersichtliche Navigationsleiste ist vorhanden.
+  - Auf der Startseite gibt es eine kurze Einleitung über die Zooh-Website.
+  - Hauptbereiche (z. B. Veranstaltungen, Tiere, Tickets, Kontakt) sind klar verlinkt.
 
-## 2. Dashboard
-- **Als eingeloggter Nutzer** möchte ich ein persönliches Dashboard sehen, **um schnell auf meine wichtigsten Funktionen und Informationen zugreifen zu können**.
-- **Als Administrator** möchte ich ein Admin-Dashboard sehen, **um die Benutzerverwaltung und Systemlogs effizient zu steuern**.
+---
 
-## 3. Eventverwaltung
-- **Als Nutzer** möchte ich Events erstellen, bearbeiten und löschen können, **um meine Termine und Aktivitäten zu organisieren**.
-- **Als Administrator** möchte ich die Events aller Nutzer einsehen und verwalten können, **um die Plattform zu moderieren**.
+## 2. Als Besucher möchte ich Informationen zu den Tieren im Zoo sehen können, um mehr über sie zu erfahren.
+- **Akzeptanzkriterien:**
+  - Eine "Tiere"-Seite listet alle Tiere mit Bildern und Kurzbeschreibungen auf.
+  - Es gibt Detailseiten zu einzelnen Tieren mit Informationen zu Herkunft, Lebensraum und Besonderheiten.
+  - Eine Suchfunktion ist verfügbar, um Tiere nach Namen oder Kategorien zu finden.
 
-## 4. Kalenderfunktion
-- **Als Nutzer** möchte ich einen Kalender sehen, der meine geplanten Events anzeigt, **um meine Termine übersichtlich darzustellen**.
-- **Als Nutzer** möchte ich Events in meinem Kalender filtern können (z. B. nach Kategorie), **um nur relevante Termine anzuzeigen**.
+---
 
-## 5. Materialverwaltung
-- **Als Nutzer** möchte ich Materialien zu meinen Events hinzufügen, bearbeiten und entfernen können, **um eine präzise Eventplanung zu ermöglichen**.
-- **Als Administrator** möchte ich Materialien global verwalten können, **um die Verfügbarkeit und Korrektheit der Materialdaten sicherzustellen**.
+## 3. Als Besucher möchte ich Tickets online kaufen können, um meinen Besuch einfach planen zu können.
+- **Akzeptanzkriterien:**
+  - Eine "Tickets"-Seite zeigt Ticketoptionen (z. B. Tageskarten, Jahreskarten, Familienkarten).
+  - Besucher können Anzahl und Art der Tickets auswählen und diese in den Warenkorb legen.
+  - Ein Checkout-Prozess ermöglicht sichere Online-Zahlung (z. B. per Kreditkarte, PayPal).
+  - Nach Kaufabschluss wird ein Ticket als PDF generiert und per E-Mail verschickt.
 
-## 6. Benachrichtigungssystem
-- **Als Nutzer** möchte ich Benachrichtigungen erhalten, wenn ein Event erstellt, geändert oder gelöscht wurde, **um immer auf dem neuesten Stand zu sein**.
-- **Als Nutzer** möchte ich Fehler- und Erfolgsmeldungen bei Aktionen (z. B. Event-Erstellung) sehen, **um die Ergebnisse meiner Aktionen nachvollziehen zu können**.
+---
 
-## 7. Responsives Design
-- **Als Nutzer** möchte ich die Website sowohl auf meinem Desktop als auch auf meinem Smartphone nutzen können, **um flexibel auf die Inhalte zugreifen zu können**.
-- **Als Nutzer** möchte ich eine benutzerfreundliche Navigation auf mobilen Geräten haben, **um die Website intuitiv bedienen zu können**.
+## 4. Als Elternteil möchte ich Informationen über kinderfreundliche Veranstaltungen finden, um ein geeignetes Programm für meine Kinder zu planen.
+- **Akzeptanzkriterien:**
+  - Eine Veranstaltungsseite listet kinderfreundliche Events mit Datum, Uhrzeit und Beschreibung.
+  - Filteroptionen nach Zielgruppe (Kinder, Erwachsene, Familien) sind verfügbar.
+  - Veranstaltungen können nach Datum oder Kategorie sortiert werden.
 
-## 8. Rechte- und Rollenmanagement
-- **Als Administrator** möchte ich Rollen für Nutzer vergeben und verwalten können, **um den Zugriff auf bestimmte Funktionen zu steuern**.
-- **Als Nutzer** möchte ich nur auf Funktionen zugreifen können, die meiner Rolle entsprechen, **um ein sicheres und personalisiertes Erlebnis zu haben**.
+---
 
-## 9. Suche und Filter
-- **Als Nutzer** möchte ich eine Suchfunktion haben, **um Events und Materialien schnell finden zu können**.
-- **Als Nutzer** möchte ich Filteroptionen nutzen können, **um meine Suchergebnisse einzuschränken**.
+## 5. Als Besucher möchte ich Kontaktinformationen des Zoos finden können, um Fragen stellen oder Feedback geben zu können.
+- **Akzeptanzkriterien:**
+  - Eine "Kontakt"-Seite zeigt die Telefonnummer, E-Mail-Adresse und Öffnungszeiten des Zoos.
+  - Ein Kontaktformular ermöglicht es, direkt Nachrichten an den Zoo zu senden.
+  - Eine Karte zeigt den Standort des Zoos und Anfahrtsbeschreibungen.
 
-## 10. Datenschutz und Sicherheit
-- **Als Nutzer** möchte ich sicher sein, dass meine persönlichen Daten geschützt sind, **um die Plattform vertrauensvoll nutzen zu können**.
-- **Als Administrator** möchte ich Zugriff auf Sicherheitsprotokolle haben, **um Probleme schnell zu identifizieren und zu beheben**.
+---
+
+## 6. Als regelmäßiger Besucher möchte ich über Neuigkeiten und Veranstaltungen per Newsletter informiert werden, um nichts zu verpassen.
+- **Akzeptanzkriterien:**
+  - Besucher können ihre E-Mail-Adresse für den Newsletter eintragen.
+  - Es gibt eine Bestätigungs-E-Mail für die Newsletter-Anmeldung (Double-Opt-In).
+  - Newsletter enthalten Updates zu neuen Tieren, Veranstaltungen und Sonderangeboten.
+
+---
+
+## 7. Als Admin möchte ich Inhalte der Website einfach aktualisieren können, um neue Informationen hinzuzufügen.
+- **Akzeptanzkriterien:**
+  - Ein Admin-Panel erlaubt das Hinzufügen und Bearbeiten von Tierbeschreibungen, Veranstaltungen und Neuigkeiten.
+  - Inhalte können per Vorschau-Option vor der Veröffentlichung überprüft werden.
+  - Admins können Benutzer-Feedback und Anfragen über ein Dashboard verwalten.
+
+---
+
+## 8. Als Besucher möchte ich die Website auf meinem Smartphone gut nutzen können, um unterwegs Informationen abzurufen.
+- **Akzeptanzkriterien:**
+  - Die Website ist vollständig responsiv und passt sich allen Bildschirmgrößen an.
+  - Navigation und Inhalte sind mobilfreundlich (z. B. Dropdown-Menüs, größere Buttons).
+
+---
+
+## 9. Als Besucher möchte ich die Zooh-Website in meiner Sprache anzeigen lassen, um Inhalte leichter verstehen zu können.
+- **Akzeptanzkriterien:**
+  - Besucher können ihre bevorzugte Sprache aus einer Liste auswählen.
+  - Alle Inhalte sind mindestens in Deutsch und Englisch verfügbar.
+  - Die Sprache wird automatisch anhand der Browsereinstellungen vorgeschlagen.
+
+---
+
+## 10. Als Besucher möchte ich eine Seite über den Umwelt- und Artenschutz des Zoos sehen, um die nachhaltigen Ziele zu verstehen.
+- **Akzeptanzkriterien:**
+  - Eine "Umwelt und Artenschutz"-Seite informiert über die nachhaltigen Projekte des Zoos.
+  - Es gibt Bilder und Videos zu laufenden Artenschutzprojekten.
+  - Besucher können über die Website für Projekte spenden.
